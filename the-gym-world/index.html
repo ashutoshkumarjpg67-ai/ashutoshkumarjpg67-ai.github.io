@@ -92,15 +92,17 @@ header.site.scrolled{border-color:var(--line);box-shadow:0 14px 34px rgba(0,0,0,
 .stage-wrap{position:relative}
 .stage{position:relative;border-radius:26px;overflow:hidden;background:linear-gradient(160deg,#181D18,#0E120E 60%);border:1px solid var(--line);box-shadow:var(--sh-lg);perspective:1100px}
 .stage-photo{position:absolute;inset:0}
-.stage-photo img{width:100%;height:100%;object-fit:cover;opacity:.5}
-.stage-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,14,12,.25),rgba(11,14,12,.55) 62%,rgba(11,14,12,.92))}
-.stage-inner{position:relative;padding:26px 22px 18px;text-align:center}
+.stage-photo img{width:100%;height:100%;object-fit:cover;opacity:.6;filter:brightness(1.12)}
+.stage-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,14,12,.18),rgba(11,14,12,.42) 62%,rgba(11,14,12,.88))}
+.stage-inner{position:relative;padding:26px 22px 86px;text-align:center}
 .stage-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(11,14,12,.75);border:1px solid var(--line-2);border-radius:999px;padding:7px 14px;font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--volt)}
 .db-scene{height:230px;display:grid;place-items:center;perspective:1100px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .db-scene:active{cursor:grabbing}
+.db-scene:focus{outline:none}
+.db-scene:focus-visible{outline:2px solid var(--volt);outline-offset:4px}
 .db3d{position:relative;width:340px;height:190px;transform-style:preserve-3d;will-change:transform}
 .db-plate{position:absolute;top:50%;left:50%;border-radius:50%;transform-style:preserve-3d}
-.db-plate .disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#4A5450,#1B211C 55%,#0C100D);border:2px solid #39423B;box-shadow:inset 0 0 0 6px rgba(255,255,255,.05)}
+.db-plate .disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#6B7A6E,#2A332D 55%,#141A15);border:2px solid rgba(200,245,66,.35);box-shadow:inset 0 0 0 6px rgba(255,255,255,.08),0 0 22px rgba(0,0,0,.5)}
 .db-plate .disc::after{content:"";position:absolute;inset:22%;border-radius:50%;border:2px solid rgba(255,255,255,.14);background:radial-gradient(circle at 40% 35%,#2A332D,#10140F)}
 .db-plate.big{width:170px;height:170px;margin:-85px 0 0 -85px}
 .db-plate.med{width:132px;height:132px;margin:-66px 0 0 -66px}
@@ -122,7 +124,8 @@ header.site.scrolled{border-color:var(--line);box-shadow:0 14px 34px rgba(0,0,0,
 .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:52px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 10px;text-align:center;box-shadow:var(--sh)}
 .stat b{font-family:"Anton",sans-serif;font-size:clamp(1.4rem,3vw,1.9rem);display:block;color:var(--volt);line-height:1;font-weight:400}
-.stat span{font-size:.72rem;color:var(--muted);font-weight:700;letter-spacing:.04em;text-transform:uppercase;display:block;margin-top:6px}
+.stat>span{font-size:.72rem;color:var(--muted);font-weight:700;letter-spacing:.04em;text-transform:uppercase;display:block;margin-top:6px}
+.stat b span{font-size:inherit}
 @media(max-width:560px){ .hero-stats{grid-template-columns:repeat(2,1fr)} .db3d{transform:scale(.82)} .db-scene{height:200px} }
 
 /* ---------- marquee ---------- */
@@ -557,13 +560,18 @@ footer li a{color:#C7D2C8}
     db.style.transform='rotateX('+rotX+'deg) rotateY('+rotY+'deg)';
     if(shadow){ var s=1-Math.abs(rotX)/220; shadow.style.transform='scaleX('+Math.max(.6,s).toFixed(2)+')'; shadow.style.opacity=(0.85-Math.abs(rotX)/160).toFixed(2); }
   }
+  var dragBase=-18, sway=0, swayDir=1;
   function tick(){
     if(!dragging){
       rotY+=velY; rotX+=velX;
       velY*=0.94; velX*=0.94;
       if(Math.abs(velY)<0.02) velY=0;
       if(Math.abs(velX)<0.02) velX=0;
-      if(!reduced && Date.now()-lastMove>2500 && Math.abs(velY)<0.1){ rotY+=0.14; } // gentle idle spin
+      if(!reduced && Date.now()-lastMove>2500 && Math.abs(velY)<0.05){
+        sway+=swayDir*0.3;
+        if(sway>42||sway<-42) swayDir*=-1;
+        rotY=dragBase+sway; // gentle idle sway — never turns fully end-on
+      } else { dragBase=rotY; sway=0; }
     }
     apply();
     raf=requestAnimationFrame(tick);
