@@ -24,7 +24,7 @@ export default function AssistantPage() {
   const [messages, setMessages] = useState<Message[]>([
     {
       role: "assistant",
-      text: "Hi — I'm the Voltora catalogue assistant. Tell me a category, a budget and how you'll use it. I only recommend products that are actually in the catalogue, and I quote their stored prices and specifications.",
+      text: "Hi — I'm the Ashutosh Electronics catalogue assistant. Tell me a category, a budget and how you'll use it. I only recommend products that are actually in the catalogue, and I quote their stored prices and specifications.",
       followUps: ["Best smartphone under ₹20,000", "Noise cancelling headphones", "Gaming laptop under ₹1.5 lakh"],
     },
   ]);
@@ -81,7 +81,7 @@ export default function AssistantPage() {
                 <Bot className="size-4" />
               </span>
               <div className="flex-1">
-                <p className="text-xs font-semibold text-ink-900">Voltora assistant</p>
+                <p className="text-xs font-semibold text-ink-900">Ashutosh Electronics assistant</p>
                 <p className="text-[10px] text-success">● Grounded in catalogue data</p>
               </div>
               <Badge tone="neutral"><ShieldCheck className="size-3" /> No invented specs</Badge>

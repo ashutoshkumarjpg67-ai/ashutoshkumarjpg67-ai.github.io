@@ -137,17 +137,17 @@ export function qaFor(product: Product): { q: string; a: string; by: string }[] 
     {
       q: "What warranty do I get with this product?",
       a: `${product.warranty}. The invoice stored in your account is the warranty proof.`,
-      by: "Voltora Support",
+      by: "Ashutosh Electronics Support",
     },
     {
       q: "Can I return or replace it if something is wrong?",
       a: `Yes — this product carries a ${product.returnWindow}. Raise a request from your order page and a pickup is scheduled.`,
-      by: "Voltora Support",
+      by: "Ashutosh Electronics Support",
     },
     {
       q: "Is no-cost EMI available?",
       a: `EMI starts at ${formatINR(emiPerMonth(product.price))}/month for 9 months on eligible credit cards. The exact plan is shown at checkout once your card is selected.`,
-      by: "Voltora Support",
+      by: "Ashutosh Electronics Support",
     },
   ];
 }

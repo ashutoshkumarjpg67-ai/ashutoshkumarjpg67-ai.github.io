@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: category.blurb,
     alternates: { canonical: `/c/${category.slug}` },
     openGraph: {
-      title: `${category.name} · Voltora`,
+      title: `${category.name} · Ashutosh Electronics`,
       description: category.blurb,
       images: [{ url: category.image, width: 1184, height: 880, alt: category.name }],
     },

@@ -173,7 +173,7 @@ function MegaMenu({ slug }: { slug: string }) {
           </div>
           <div className="flex flex-col justify-between rounded-xl bg-ink-950 p-5 text-white">
             <div>
-              <p className="eyebrow text-gold-400">Voltora edit</p>
+              <p className="eyebrow text-gold-400">Ashutosh Electronics edit</p>
               <p className="mt-2 font-display text-lg font-semibold leading-snug">
                 {category.name} worth the upgrade
               </p>

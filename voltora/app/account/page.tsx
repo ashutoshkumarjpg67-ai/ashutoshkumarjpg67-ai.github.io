@@ -316,7 +316,7 @@ export default function AccountPage() {
                   {([
                     ["orders", "Order updates", "Confirmation, dispatch and delivery alerts"],
                     ["priceDrops", "Price drop alerts", "When a wishlist item falls in price"],
-                    ["newsletter", "The Voltora list", "One email a week with launches and offers"],
+                    ["newsletter", "The Ashutosh Electronics list", "One email a week with launches and offers"],
                     ["sms", "SMS alerts", "Delivery-day notifications"],
                     ["whatsapp", "WhatsApp updates", "Requires an authorised WhatsApp Business sender"],
                   ] as [keyof typeof notifications, string, string][]).map(([key, title, copy]) => (

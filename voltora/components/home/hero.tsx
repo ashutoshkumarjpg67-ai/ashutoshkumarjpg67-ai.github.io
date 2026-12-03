@@ -44,7 +44,7 @@ export function Hero() {
               </span>
             </h1>
             <p className="mt-5 max-w-md text-[15px] leading-7 text-white/65 sm:text-base">
-              Every phone, laptop and pair of headphones on Voltora is picked for build quality, real-world
+              Every phone, laptop and pair of headphones on Ashutosh Electronics is picked for build quality, real-world
               performance and support that answers. Clear specifications. Honest prices.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">

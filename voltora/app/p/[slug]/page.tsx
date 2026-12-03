@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: `${product.summary} ${product.highlights[0]}. ${product.warranty}.`,
     alternates: { canonical: `/p/${product.slug}` },
     openGraph: {
-      title: `${product.name} · Voltora`,
+      title: `${product.name} · Ashutosh Electronics`,
       description: product.summary,
       images: [{ url: product.image, width: 1184, height: 880, alt: product.name }],
     },
@@ -51,7 +51,7 @@ export default async function ProductPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
-    image: [`https://voltora.example${product.image}`],
+    image: [`https://ashutoshelectronics.example${product.image}`],
     description: product.summary,
     brand: { "@type": "Brand", name: product.brand },
     sku: product.id.toUpperCase(),
@@ -60,7 +60,7 @@ export default async function ProductPage({ params }: Props) {
       priceCurrency: "INR",
       price,
       availability: stock > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-      url: `https://voltora.example/p/${product.slug}`,
+      url: `https://ashutoshelectronics.example/p/${product.slug}`,
       itemCondition: "https://schema.org/NewCondition",
     },
     aggregateRating: {
@@ -74,12 +74,12 @@ export default async function ProductPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://voltora.example/" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://ashutoshelectronics.example/" },
       {
         "@type": "ListItem",
         position: 2,
         name: product.category,
-        item: `https://voltora.example/c/${product.category}`,
+        item: `https://ashutoshelectronics.example/c/${product.category}`,
       },
       { "@type": "ListItem", position: 3, name: product.name },
     ],

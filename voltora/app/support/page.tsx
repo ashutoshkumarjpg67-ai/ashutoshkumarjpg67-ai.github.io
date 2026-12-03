@@ -7,7 +7,7 @@ import { SupportForm } from "@/components/support/support-form";
 export const metadata: Metadata = {
   title: "Help centre — delivery, returns, warranties and payments",
   description:
-    "Voltora support: delivery timelines, 7-day replacement and return policy, brand warranties, payment options and contact details.",
+    "Ashutosh Electronics support: delivery timelines, 7-day replacement and return policy, brand warranties, payment options and contact details.",
   alternates: { canonical: "/support" },
 };
 
@@ -21,7 +21,7 @@ const faqs = [
     a: "Any manufacturing defect, dead-on-arrival issue or significantly not-as-described item. Raise it from the order page and a pickup is scheduled. The replacement ships once the original is received, and refunds go back to the original payment method.",
   },
   {
-    q: "Is the warranty handled by Voltora or the brand?",
+    q: "Is the warranty handled by Ashutosh Electronics or the brand?",
     a: "Warranty is provided by the manufacturer through their authorised service centres. The invoice stored in your account is your proof of purchase. Warranty length varies by product and is shown on every product page.",
   },
   {
@@ -54,7 +54,7 @@ export default function SupportPage() {
           </h1>
           <div className="mt-6 flex flex-wrap gap-4 text-xs text-white/60">
             <span className="flex items-center gap-1.5"><Phone className="size-4 text-gold-400" /> 1800 000 000</span>
-            <span className="flex items-center gap-1.5"><Mail className="size-4 text-gold-400" /> care@voltora.example</span>
+            <span className="flex items-center gap-1.5"><Mail className="size-4 text-gold-400" /> care@ashutoshelectronics.example</span>
             <span className="flex items-center gap-1.5"><Clock className="size-4 text-gold-400" /> 9am–9pm IST, all days</span>
             <span className="flex items-center gap-1.5"><MapPin className="size-4 text-gold-400" /> Bengaluru · Mumbai · Delhi NCR</span>
           </div>
@@ -191,7 +191,7 @@ export default function SupportPage() {
               <p className="eyebrow text-gold-600">Contact</p>
               <ul className="mt-3 space-y-2 text-xs text-ink-600">
                 <li className="flex items-center gap-2"><Phone className="size-3.5 text-ink-400" /> 1800 000 000 (toll-free)</li>
-                <li className="flex items-center gap-2"><Mail className="size-3.5 text-ink-400" /> care@voltora.example</li>
+                <li className="flex items-center gap-2"><Mail className="size-3.5 text-ink-400" /> care@ashutoshelectronics.example</li>
                 <li className="flex items-center gap-2"><Clock className="size-3.5 text-ink-400" /> 9am–9pm IST, all days</li>
                 <li className="flex items-center gap-2"><MapPin className="size-3.5 text-ink-400" /> 4th floor, 12 Residency Road, Bengaluru 560025</li>
               </ul>

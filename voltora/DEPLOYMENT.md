@@ -1,6 +1,6 @@
-# Voltora — production deployment guide
+# Ashutosh Electronics — production deployment guide
 
-This document is the concrete plan for taking the Voltora demo build to a live
+This document is the concrete plan for taking the Ashutosh Electronics demo build to a live
 storefront. Nothing here is implemented yet; the app currently runs with demo data
 and an in-memory store.
 
@@ -34,7 +34,7 @@ STORAGE_SECRET_ACCESS_KEY=
 
 # Transactional email (server only)
 EMAIL_API_KEY=
-EMAIL_FROM="Voltora <care@your-domain.example>"
+EMAIL_FROM="Ashutosh Electronics <care@your-domain.example>"
 
 # Logistics / PIN serviceability (server only)
 LOGISTICS_API_KEY=
@@ -240,7 +240,7 @@ the variant price and inventory inside the transaction.
    session), validates the cart server-side, creates a Razorpay order for the
    server-computed amount and returns the public `order_id` and key ID.
 2. The browser opens Razorpay Checkout with that order ID. Card data never touches
-   Voltora's servers.
+   Ashutosh Electronics's servers.
 3. `POST /api/payments/razorpay/webhook` verifies the signature with
    `RAZORPAY_WEBHOOK_SECRET` over the raw body, then marks the order paid
    idempotently (store the event ID to dedupe retries).
@@ -349,7 +349,7 @@ one job per request.
 - [ ] Coupon limits, minimum order and expiry are enforced server-side.
 - [ ] Guest checkout and signed-in checkout both work; addresses isolate per user.
 - [ ] `/admin`, `/api/admin/*` and `/api/inventory` reject unauthenticated users.
-- [ ] Card details never appear in network requests to Voltora's own API.
+- [ ] Card details never appear in network requests to Ashutosh Electronics's own API.
 - [ ] Webhook signatures verified; duplicate events are idempotent.
 - [ ] `sitemap.xml` and `robots.txt` use the production domain and reference
       the correct URLs.

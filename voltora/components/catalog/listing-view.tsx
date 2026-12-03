@@ -124,7 +124,7 @@ export function ListingView({
 
             {products.length > 0 && (
               <div className="mt-10 rounded-2xl border border-line bg-white p-6">
-                <h2 className="text-lg font-semibold text-ink-900">Buying {title.toLowerCase()} on Voltora</h2>
+                <h2 className="text-lg font-semibold text-ink-900">Buying {title.toLowerCase()} on Ashutosh Electronics</h2>
                 <div className="mt-2 grid gap-4 text-sm leading-6 text-ink-500 sm:grid-cols-2">
                   <p>
                     Every listing shows the exact price, MRP, stock position and delivery estimate before you add

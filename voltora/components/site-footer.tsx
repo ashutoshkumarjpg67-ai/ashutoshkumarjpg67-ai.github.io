@@ -28,7 +28,7 @@ export function SiteFooter() {
       <div className="border-b border-white/10">
         <div className="wrap grid gap-8 py-12 lg:grid-cols-[1.1fr_1fr] lg:items-center">
           <div>
-            <p className="eyebrow text-gold-400">The Voltora list</p>
+            <p className="eyebrow text-gold-400">The Ashutosh Electronics list</p>
             <h2 className="mt-2 max-w-md font-display text-2xl font-semibold leading-tight sm:text-3xl">
               Launch alerts, price drops and the occasional quiet bargain.
             </h2>
@@ -52,7 +52,7 @@ export function SiteFooter() {
               <Phone className="size-4 text-gold-400" /> 1800 000 000 · 9am–9pm IST
             </p>
             <p className="flex items-center gap-2">
-              <Mail className="size-4 text-gold-400" /> care@voltora.example
+              <Mail className="size-4 text-gold-400" /> care@ashutoshelectronics.example
             </p>
             <p className="flex items-center gap-2">
               <MapPin className="size-4 text-gold-400" /> Bengaluru · Mumbai · Delhi NCR
@@ -118,7 +118,7 @@ export function SiteFooter() {
 
       <div className="border-t border-white/10">
         <div className="wrap flex flex-col gap-4 py-6 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Voltora Retail Pvt. Ltd. Demo storefront — not a live retailer.</p>
+          <p>© {new Date().getFullYear()} Ashutosh Electronics Retail Pvt. Ltd. Demo storefront — not a live retailer.</p>
           <div className="flex flex-wrap items-center gap-2">
             {["UPI", "Visa", "Mastercard", "RuPay", "EMI", "COD"].map((method) => (
               <span key={method} className="rounded border border-white/15 px-2 py-1 text-[10px] font-semibold tracking-wide">

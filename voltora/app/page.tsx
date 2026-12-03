@@ -262,7 +262,7 @@ export default function HomePage() {
       <section className="wrap py-14">
         <div className="grid gap-8 rounded-3xl border border-line bg-gradient-to-br from-ink-950 via-ink-900 to-ink-800 p-6 sm:p-10 lg:grid-cols-2 lg:items-center">
           <div>
-            <p className="eyebrow text-gold-400">Voltora insider</p>
+            <p className="eyebrow text-gold-400">Ashutosh Electronics insider</p>
             <h2 className="mt-2 font-display text-2xl font-semibold text-white sm:text-3xl">
               Price drops before they sell out
             </h2>

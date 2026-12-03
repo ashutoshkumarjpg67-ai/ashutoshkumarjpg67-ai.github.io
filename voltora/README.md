@@ -1,6 +1,6 @@
-# VOLTORA — premium electronics storefront
+# ASHUTOSH ELECTRONICS — premium electronics storefront
 
-Voltora is a Next.js 16 (App Router) + TypeScript + Tailwind CSS 4 electronics
+Ashutosh Electronics is a Next.js 16 (App Router) + TypeScript + Tailwind CSS 4 electronics
 commerce platform: a curated 57-product catalogue, faceted browsing, product detail
 with variants and specifications, cart and checkout, a server-validated order and
 inventory system, an operations dashboard, and a catalogue-grounded shopping

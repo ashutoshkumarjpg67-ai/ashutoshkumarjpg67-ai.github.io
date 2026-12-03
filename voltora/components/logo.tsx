@@ -3,7 +3,7 @@ import { cn } from "@/components/ui";
 
 export function Logo({ className, compact = false }: { className?: string; compact?: boolean }) {
   return (
-    <Link href="/" aria-label="Voltora home" className={cn("group flex items-center gap-2.5", className)}>
+    <Link href="/" aria-label="Ashutosh Electronics home" className={cn("group flex items-center gap-2.5", className)}>
       <svg viewBox="0 0 40 40" className="size-9 shrink-0" role="img" aria-hidden="true">
         <defs>
           <linearGradient id="voltora-gold" x1="0" y1="0" x2="1" y2="1">
@@ -18,7 +18,7 @@ export function Logo({ className, compact = false }: { className?: string; compa
       </svg>
       {!compact && (
         <span className="flex flex-col leading-none">
-          <span className="font-display text-[22px] font-extrabold tracking-[0.14em] text-ink-900">VOLTORA</span>
+          <span className="font-display text-[22px] font-extrabold tracking-[0.14em] text-ink-900">ASHUTOSH ELECTRONICS</span>
           <span className="mt-1 text-[8px] font-semibold tracking-[0.3em] text-ink-400">PREMIUM TECHNOLOGY</span>
         </span>
       )}

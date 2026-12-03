@@ -157,7 +157,7 @@ function seedDb(): Db {
       trackingId: ["Shipped", "Out for delivery", "Delivered", "Returned", "Refunded"].includes(status)
         ? `VLTX${100234 + i * 37}IN`
         : undefined,
-      carrier: ["Shipped", "Out for delivery", "Delivered", "Returned", "Refunded"].includes(status) ? "Voltora Express" : undefined,
+      carrier: ["Shipped", "Out for delivery", "Delivered", "Returned", "Refunded"].includes(status) ? "Ashutosh Electronics Express" : undefined,
       customerName: address.fullName,
       demo: true,
     };
@@ -318,7 +318,7 @@ export function updateOrderStatus(id: string, next: OrderStatus, note?: string) 
   order.timeline.push({ status: next, at: new Date().toISOString(), note: note?.trim() || statusNote[next] });
   if (next === "Shipped") {
     order.trackingId = order.trackingId ?? `VLTX${Math.floor(100000 + Math.random() * 899999)}IN`;
-    order.carrier = order.carrier ?? "Voltora Express";
+    order.carrier = order.carrier ?? "Ashutosh Electronics Express";
   }
   if (next === "Refunded") order.paymentStatus = "Refunded";
   if (next === "Delivered" && order.paymentMethod === "cod") order.paymentStatus = "Paid";

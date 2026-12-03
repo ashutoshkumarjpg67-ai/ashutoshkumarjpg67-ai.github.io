@@ -22,22 +22,22 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Voltora — Premium electronics, chosen carefully",
-    template: "%s · Voltora",
+    default: "Ashutosh Electronics — Premium electronics, chosen carefully",
+    template: "%s · Ashutosh Electronics",
   },
   description:
     "Flagship smartphones, considered laptops, audio and home electronics with clear specifications, honest pricing and fast delivery across India.",
-  keywords: ["electronics", "smartphones", "laptops", "audio", "televisions", "Voltora"],
-  applicationName: "Voltora",
+  keywords: ["electronics", "smartphones", "laptops", "audio", "televisions", "Ashutosh Electronics"],
+  applicationName: "Ashutosh Electronics",
   openGraph: {
     type: "website",
-    siteName: "Voltora",
-    title: "Voltora — Premium electronics, chosen carefully",
+    siteName: "Ashutosh Electronics",
+    title: "Ashutosh Electronics — Premium electronics, chosen carefully",
     description:
       "Flagship smartphones, considered laptops, audio and home electronics with clear specifications and honest pricing.",
     url: "/",
   },
-  twitter: { card: "summary_large_image", title: "Voltora", description: "Premium electronics, chosen carefully." },
+  twitter: { card: "summary_large_image", title: "Ashutosh Electronics", description: "Premium electronics, chosen carefully." },
   robots: { index: true, follow: true },
   icons: {
     icon: "/favicon.svg",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "OnlineStore",
-  name: "Voltora",
+  name: "Ashutosh Electronics",
   url: siteUrl,
   description: "Premium electronics retailer for smartphones, laptops, audio, televisions and home appliances.",
   areaServed: "IN",

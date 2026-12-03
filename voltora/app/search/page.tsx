@@ -13,8 +13,8 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   return {
     title: query ? `Search results for “${query}”` : "All products",
     description: query
-      ? `Products matching “${query}” across the Voltora catalogue.`
-      : "Browse the full Voltora electronics catalogue with filters for brand, price, storage and rating.",
+      ? `Products matching “${query}” across the Ashutosh Electronics catalogue.`
+      : "Browse the full Ashutosh Electronics electronics catalogue with filters for brand, price, storage and rating.",
     robots: { index: !query, follow: true },
   };
 }
