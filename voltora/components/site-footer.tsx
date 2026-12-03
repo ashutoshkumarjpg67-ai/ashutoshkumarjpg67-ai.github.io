@@ -42,7 +42,7 @@ export function SiteFooter() {
 
       <div className="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5">
         <div className="lg:col-span-2">
-          <Logo className="[&_span]:text-white" />
+          <Logo className="[&_span]:text-white [&_span:last-child]:text-white/60" />
           <p className="mt-4 max-w-xs text-sm leading-6 text-white/50">
             Premium electronics, chosen carefully. Flagship smartphones, considered laptops and the accessories that
             actually fit — with clear specifications and honest pricing.
